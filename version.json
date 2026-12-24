@@ -1,0 +1,6 @@
+{
+  "versionCode": 26,
+  "versionName": "1.7.2",
+  "apkUrl": "https://github.com/sos-soundonset/sosboxcloud-android-releases/releases/latest",
+  "notes": "Bat R8/ProGuard bao ve ma nguon cho ban Release va chuyen kenh kiem tra cap nhat sang repo phat hanh Public rieng (sosboxcloud-android-releases)."
+}
