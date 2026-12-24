@@ -1,12 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.8.0",
+  "versionCode": 28,
+  "versionName": "1.9.0",
   "apkUrl": "https://github.com/sos-soundonset/sosboxcloud-android-releases/releases/latest",
-  "notes": "Them bo loc Monitor DSP offline trong trinh nghe thu .WAV: HPF 80Hz (cat gio/u tram), Notch 50Hz (khu u dien Viet Nam), Voice +4dB (nang ro thoai 2.5kHz). Chi ap dung khi nghe thu, giu nguyen file goc 100%."
-}
-{
-  "versionCode": 27,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/sos-soundonset/sosboxcloud-android-releases/releases/latest",
-  "notes": "Them bo loc Monitor DSP offline trong trinh nghe thu .WAV: HPF 80Hz (cat gio/u tram), Notch 50Hz (khu u dien Viet Nam), Voice +4dB (nang ro thoai 2.5kHz). Chi ap dung khi nghe thu, giu nguyen file goc 100%."
+  "notes": "Trang phat .WAV & RTA Pre/Post toan man hinh moi (220dp 48 dai cot) + Monitor DSP nang cap: HPF 3 moc (80/120/160Hz 24dB/oct), De-Hum 50+100Hz, Voice Clear (+6dB), Gain (+6/+12dB), Mono Sum, Phase Ø (R) va A/B Bypass."
 }
