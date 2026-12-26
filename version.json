@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.0.0",
+  "versionCode": 32,
+  "versionName": "2.1.2",
   "apkUrl": "https://github.com/sos-soundonset/sosboxcloud-android-releases/releases/latest",
-  "notes": "Ban thuong mai v2.0.0: He thong License Key offline gan Device ID (Freemium / PRO), man hinh kich hoat PRO + sua triet de loi so -48/-72 de len cot RTA."
+  "notes": "v2.1.2: Bo o whitelist email test cu, them bang chon tai khoan Google (doi email de dang hoac them tai khoan moi), sua loi chu thong bao."
 }
