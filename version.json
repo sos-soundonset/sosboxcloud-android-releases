@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.9.0",
+  "versionCode": 29,
+  "versionName": "2.0.0",
   "apkUrl": "https://github.com/sos-soundonset/sosboxcloud-android-releases/releases/latest",
-  "notes": "Trang phat .WAV & RTA Pre/Post toan man hinh moi (220dp 48 dai cot) + Monitor DSP nang cap: HPF 3 moc (80/120/160Hz 24dB/oct), De-Hum 50+100Hz, Voice Clear (+6dB), Gain (+6/+12dB), Mono Sum, Phase Ø (R) va A/B Bypass."
+  "notes": "Ban thuong mai v2.0.0: He thong License Key offline gan Device ID (Freemium / PRO), man hinh kich hoat PRO + sua triet de loi so -48/-72 de len cot RTA."
 }
