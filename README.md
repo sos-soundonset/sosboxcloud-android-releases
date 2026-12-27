@@ -54,6 +54,4 @@
 - **Cleaner `UploadService` error messages:** Human-readable session-expired prompt during background uploads.
 
 ## Support
-Email: `sos.locationsound+support@gmail.com` · [Privacy Policy](https://github.com/sos-soundonset/sosboxcloud-android-releases/blob/main/PRIVACY_POLICY.md)
-## Support
 Email: `sos.locationsound@gmail.com` · [Privacy Policy](https://github.com/sos-soundonset/sosboxcloud-android-releases/blob/main/PRIVACY_POLICY.md)
