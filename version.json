@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.1.2",
+  "versionCode": 33,
+  "versionName": "2.1.3",
   "apkUrl": "https://github.com/sos-soundonset/sosboxcloud-android-releases/releases/latest",
-  "notes": "v2.1.2: Bo o whitelist email test cu, them bang chon tai khoan Google (doi email de dang hoac them tai khoan moi), sua loi chu thong bao."
+  "notes": "v2.1.3: Tu dong lam moi phien Google Drive khi het han (sua loi HTTP 401), hien ro so file bi loc/bo qua khi quet the SD/USB."
 }
