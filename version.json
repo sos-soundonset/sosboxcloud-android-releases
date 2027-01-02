@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.1.3",
+  "versionCode": 35,
+  "versionName": "2.1.5",
   "apkUrl": "https://github.com/sos-soundonset/sosboxcloud-android-releases/releases/latest",
-  "notes": "v2.1.3: Tu dong lam moi phien Google Drive khi het han (sua loi HTTP 401), hien ro so file bi loc/bo qua khi quet the SD/USB."
+  "notes": "v2.1.5: Them che do xem Curve (pho muot) va Spectrogram (Waterfall nhiet theo thoi gian) ngay trong cua so RTA cua Google Drive."
 }
